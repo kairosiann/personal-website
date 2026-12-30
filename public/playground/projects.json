@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "travel-log",
+    "name": "Travel Log",
+    "kind": "tool",
+    "date": "2026-12-30",
+    "blurb": "travel recs on a departures board",
+    "lede": "Recs from places I've been, and from friends for places I want to go. Spin the globe or pick a city to open it. The trips in this demo are samples.",
+    "why": [
+      "When a friend asks what to do in Paris, I want to send them one page.",
+      "Friends give me recs too, and I needed somewhere to keep them."
+    ],
+    "how": "Built with Claude Code. The map uses Natural Earth and GeoNames data.",
+    "run": "travel-log.html",
+    "download": "travel-log.html",
+    "height": 640
+  }
+]

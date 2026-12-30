@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playground — Ryan H. Kim</title>
+  <meta name="description" content="Small things Ryan H. Kim made for himself: games, tools and web apps. Try them here or download them.">
+  <meta name="author" content="Ryan H. Kim">
+  <meta name="theme-color" content="#ECE6D8">
+  <link rel="canonical" href="https://ryanhwangkim.com/playground/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Playground — Ryan H. Kim">
+  <meta property="og:description" content="Small things I made for myself. Try them here or take them with you.">
+  <meta property="og:url" content="https://ryanhwangkim.com/playground/">
+
+  <link rel="icon" href="/favicon_light.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/playground/playground.css">
+  <link rel="stylesheet" href="/playground/night.css">
+  <script src="/playground/mode.js"></script>
+</head>
+<body>
+<div class="view-pad switch-layer">
+  <div class="switch-place">
+    <button class="mode-switch" id="mode-switch" type="button" role="switch" aria-label="Terminal view" aria-checked="false"><span class="thumb"><span class="lens"><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="1.75" width="11" height="12.5" rx="1.75"/><path d="M5.25 5.25h5.5M5.25 8h5.5M5.25 10.75h3"/></svg></span><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1.25" y="2.5" width="13.5" height="11" rx="1.75"/><path d="m4.25 5.75 2.25 2.25-2.25 2.25M8.5 10.25h3"/></svg></span></span><span class="shine"></span></span></button>
+  </div>
+</div>
+
+<div class="view view-pad view-day">
+  <main class="window" id="window">
+    <header class="bar">
+      <h1 class="brand">Playground</h1>
+      <a class="home-link" href="/" aria-label="ryanhwangkim.com"><span class="home-name">ryanhwangkim.com </span><span aria-hidden="true">↩</span></a>
+      <span class="track" aria-hidden="true"><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="1.75" width="11" height="12.5" rx="1.75"/><path d="M5.25 5.25h5.5M5.25 8h5.5M5.25 10.75h3"/></svg></span><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1.25" y="2.5" width="13.5" height="11" rx="1.75"/><path d="m4.25 5.75 2.25 2.25-2.25 2.25M8.5 10.25h3"/></svg></span></span>
+    </header>
+    <div class="window-body">
+  <aside class="sidebar" aria-label="All projects">
+    <label class="search" for="q">
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="6" cy="6" r="4.2"/><path d="m9.2 9.2 3 3"/></svg>
+      <input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="drop-results" aria-autocomplete="list" aria-keyshortcuts="Meta+K Control+K /" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Search or jump to…">
+      <kbd class="shortcut" data-shortcut>⌘K</kbd>
+    </label>
+    <div class="drop" id="drop" hidden>
+      <div class="drop-results" id="drop-results" role="listbox" aria-label="Results"></div>
+      <div class="drop-tip" aria-hidden="true"><span>Start with <code>&gt;</code> for commands</span><span class="end">↵ open · <span data-mod>⌘</span>↵ download · esc</span></div>
+    </div>
+    <div class="list" id="list"></div>
+  </aside>
+  <article class="note" id="note">
+    <p class="note-empty">Loading…</p>
+  </article>
+    </div>
+  </main>
+</div>
+
+<div class="view view-pad view-night night" id="night">
+  <main class="window shell" aria-label="Playground shell">
+    <header class="bar">
+      <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>
+      <h1>~/playground</h1>
+      <a class="home-link" href="/" aria-label="ryanhwangkim.com"><span class="home-name">ryanhwangkim.com </span><span aria-hidden="true">↩</span></a>
+      <span class="track" aria-hidden="true"><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="1.75" width="11" height="12.5" rx="1.75"/><path d="M5.25 5.25h5.5M5.25 8h5.5M5.25 10.75h3"/></svg></span><span class="cell"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1.25" y="2.5" width="13.5" height="11" rx="1.75"/><path d="m4.25 5.75 2.25 2.25-2.25 2.25M8.5 10.25h3"/></svg></span></span>
+    </header>
+    <div class="screen" id="screen">
+      <div class="out" id="out" role="log" aria-live="polite" aria-label="Output"></div>
+      <div class="input-line">
+        <span class="ps1" aria-hidden="true"><span class="path">~/playground</span><span class="arrow">›</span></span>
+        <div class="input-wrap">
+          <span class="ghost" id="ghost" aria-hidden="true"></span>
+          <input id="cmd" type="text" aria-label="Type a command. Try help." autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+        </div>
+      </div>
+    </div>
+    <div class="shell-end">
+  <div class="chips" role="group" aria-label="Commands">
+    <button class="chip" type="button" data-run="ls">ls</button>
+    <button class="chip" type="button" data-run="new">new</button>
+    <button class="chip" type="button" data-run="random">random</button>
+    <button class="chip" type="button" data-run="help">help</button>
+    <button class="chip" type="button" data-run="clear">clear</button>
+  </div>
+    <p class="shell-foot">tab completes · ↑↓ history</p>
+    </div>
+  </main>
+</div>
+
+<div class="seam" id="seam" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/playground/playground.js" defer></script>
+<script src="/playground/night.js" defer></script>
+</body>
+</html>
